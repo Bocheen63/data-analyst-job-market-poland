@@ -1,6 +1,6 @@
 # Data Analyst Job Market in Poland – Analysis of Job Offers
 
-AAn end-to-end analysis of 40 data analyst job offers collected in December 2026 from justjoin.it, pracuj.pl, rocketjobs.pl and LinkedIn: data collection in Python, cleaning in pandas, analysis in Excel and an interactive dashboard in Power BI.
+An end-to-end analysis of 40 data analyst job offers collected in December 2026 from justjoin.it, pracuj.pl, rocketjobs.pl and LinkedIn: data collection in Python, cleaning in pandas, analysis in Excel and an interactive dashboard in Power BI.
 
 ![Dashboard – overview](images/przeglad.png)
 
